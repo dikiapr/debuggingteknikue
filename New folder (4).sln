@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WithAuditTrail", "WithAuditTrail\WithAuditTrail.csproj", "{3D75F44B-E89F-DEF8-DCD8-F8BCD170B401}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WithoutAuditTrail", "WithoutAuditTrail\WithoutAuditTrail.csproj", "{43381D31-F2B3-32FF-311C-AE03932D9186}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D75F44B-E89F-DEF8-DCD8-F8BCD170B401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D75F44B-E89F-DEF8-DCD8-F8BCD170B401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D75F44B-E89F-DEF8-DCD8-F8BCD170B401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D75F44B-E89F-DEF8-DCD8-F8BCD170B401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43381D31-F2B3-32FF-311C-AE03932D9186}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43381D31-F2B3-32FF-311C-AE03932D9186}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43381D31-F2B3-32FF-311C-AE03932D9186}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43381D31-F2B3-32FF-311C-AE03932D9186}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23060699-CBAD-4C62-A1D0-579193BB1C9A}
+	EndGlobalSection
+EndGlobal

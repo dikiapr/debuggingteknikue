@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "cfpz0brCYF4=",
+  "success": true,
+  "projectFilePath": "C:\\New folder (4)\\WithAuditTrail\\WithAuditTrail.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bootcamp-Diki\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Bootcamp-Diki\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Bootcamp-Diki\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Bootcamp-Diki\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
